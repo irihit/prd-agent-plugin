@@ -1,0 +1,18 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Generated workflow artifacts from running skills locally
+/requirements_brief.md
+/goldfish_context.md
+/prd_draft.md
+/prd_review_report.md
+/prd_triage_proposal.md
+/prd_resolution_log.md
+examples/sample-prd/prd_review_report.md
+examples/sample-prd/prd_triage_proposal.md
+examples/sample-prd/prd_resolution_log.md

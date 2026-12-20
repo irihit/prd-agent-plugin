@@ -1,0 +1,25 @@
+{
+  "name": "prd-agent-plugin-marketplace",
+  "owner": {
+    "name": "irihit",
+    "url": "https://github.com/irihit"
+  },
+  "metadata": {
+    "description": "Marketplace for prd-agent-plugin: Elephant-Goldfish Model (EGM) skills for PRD and requirements engineering."
+  },
+  "plugins": [
+    {
+      "name": "prd-agent-plugin",
+      "source": "./",
+      "description": "Applies the Elephant-Goldfish Model (EGM) to PRD and requirements engineering: problem-first brainstorming, gated drafting, 5-stage stateless Goldfish review, and disciplined triage.",
+      "category": "productivity",
+      "tags": [
+        "prd",
+        "requirements-engineering",
+        "egm",
+        "iso-29148",
+        "review"
+      ]
+    }
+  ]
+}
